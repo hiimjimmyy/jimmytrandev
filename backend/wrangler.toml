@@ -1,0 +1,13 @@
+name = "portfolio-contact-worker"
+main = "src/entry.py"
+workers_dev = true
+compatibility_date = "2025-01-30"
+compatibility_flags = ["python_workers"]
+
+[vars]
+ALLOWED_ORIGINS = "http://localhost:4321"
+
+[[kv_namespaces]]
+binding = "CONTACT_MESSAGES"
+id = ""
+preview_id = ""
