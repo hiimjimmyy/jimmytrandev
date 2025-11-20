@@ -1,8 +1,14 @@
-# Portfolio on Cloudflare Pages + Python Worker
+# Digital Resume & Project Showcase (Cloudflare Pages + Python Worker)
 
-This repository contains a React-based portfolio front end (built with Vite) and a Python Cloudflare Worker that
-processes contact-form submissions. The project is optimized for hosting entirely on Cloudflare: Pages serves the
-front-end build and a Workers KV-powered Python API stores inbound leads.
+This repo is my digital resume plus a showcase of projects I've built. The frontend (React + Vite + TypeScript) tells
+the story, and a Python Cloudflare Worker handles the contact form so recruiters/clients can reach me directly.
+Everything runs on Cloudflare: Pages serves the site and a KV-backed Worker captures inbound messages.
+
+## What you'll find
+
+- **Resume-first homepage**: Hero, metrics, and a résumé download card.
+- **Project highlights**: Cards fed by structured data, ready to swap in real media and links.
+- **Contact flow**: Form posts to a Python Worker, with KV storage for inbound messages if you don't yet wire up email.
 
 ## Stack
 
