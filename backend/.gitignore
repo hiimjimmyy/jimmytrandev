@@ -1,0 +1,11 @@
+.venv/
+.pyenv/
+.pytype/
+.pytest_cache/
+__pycache__/
+.uv/
+.rye/
+.ruff_cache/
+node_modules/
+wrangler.log
+.cache/

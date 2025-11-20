@@ -1,0 +1,19 @@
+[project]
+name = "portfolio-backend"
+version = "0.1.0"
+description = "Cloudflare Python Worker that powers the portfolio contact form"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.9",
+    "email-validator>=2.2",
+]
+
+[dependency-groups]
+dev = [
+    "workers-py>=0.2.0",
+    "workers-runtime-sdk>=0.0.23",
+]
+
+[tool.uv]
+default-groups = ["dev"]
