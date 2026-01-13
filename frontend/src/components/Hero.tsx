@@ -20,10 +20,7 @@ export function Hero() {
         setDisplayText(current.slice(0, displayText.length + 1))
       }, typingSpeed)
     } else if (!isDeleting && displayText.length === current.length) {
-      if (phraseIndex === phrases.length - 1) {
-        // final phrase stays on screen
-        setIsDeleting(false)
-      } else {
+      if (phraseIndex !== phrases.length - 1) {
         timeout = window.setTimeout(() => setIsDeleting(true), 1000)
       }
     } else if (isDeleting && displayText.length > 0) {
